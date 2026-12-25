@@ -1,0 +1,7 @@
+{
+    "token": "YOUR_BOT_TOKEN",
+    "prefix": "!",
+    "openrouter_key": "YOUR_API_KEY",
+    "openrouter_model": "openrouter/free",
+    "language": "en"
+}

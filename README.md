@@ -221,7 +221,7 @@ Other cogs must use the shared language utility to support global language chang
 
 ## Credits
 
-Developed by **Lucifer & Slayer**
+Developed by **Lucifer**
 
 - **GitHub:** [lucifer-reborn](https://github.com/lucifer-reborn)
 - **YouTube:** [@luciferr-gg](https://www.youtube.com/@luciferr-gg)
